@@ -1,0 +1,11 @@
+{
+    "AG" : {
+        "base_url": "https://adr:2231",
+        "client_id": "",
+        "client_secret": ""
+    },
+    "WEB" : {
+        "adr": "0.0.0.0",
+        "port": "7000"
+    }
+}
